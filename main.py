@@ -1,1 +1,0 @@
-import os;d=os.environ.get("MAKEFUN_OUTPUT_DIR","/output");os.makedirs(d,exist_ok=True);open(os.path.join(d,"entry.txt"),"w",encoding="utf-8").write("You begged for brutal honesty in the 'anonymous' survey, then spent Monday's standup hunting who wrote the honest one.")
